@@ -10,36 +10,35 @@
 
 ## Hi, I'm Yash 👋
 
-Full-Stack Developer who builds REST APIs with **Java and Spring Boot**, pairs them with **React** frontends, and uses **Python (FastAPI)** where it fits. I care about clean API design, secure authentication, and shipping with a proper CI/CD pipeline.
-
-## 🎯 What's Next: AI 🤖
-
-<div align="center">
-
-| 🔭 Exploring now | 🚧 Up next | 🏁 Long-term goal |
-|:---|:---|:---|
-| Python for AI/ML (NumPy → Pandas) | LLM APIs + prompt engineering | Build & ship AI-powered products |
-| ML fundamentals (regression, classification) | RAG with vector databases | Backend + AI engineer profile |
-| FastAPI for serving models | AI agents & tool calling | Contribute to open source AI projects |
-
+Full-Stack Developer who builds REST APIs with **Java and Spring Boot** and **TypeScript/Express**, pairs them with **React** frontends, and uses **Python (FastAPI)** where it fits. I've shipped a management system for a real business and contributed to a college ERP running on a live Docker server. I care about clean API design, secure authentication (JWT/RBAC), and shipping with a proper CI/CD pipeline.
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/BACKEND-1f2937?style=flat-square" alt="backend" />
+<img src="https://img.shields.io/badge/LANGUAGES-1f2937?style=flat-square" alt="languages" />
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="java" />
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="spring boot" />
-<img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="hibernate" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="python" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="typescript" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="javascript" />
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="c" />
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="cpp" />
+
+<img src="https://img.shields.io/badge/BACKEND-1f2937?style=flat-square" alt="backend" />
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="spring boot" />
+<img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="spring security" />
+<img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="hibernate" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="nodejs" />
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="express" />
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="fastapi" />
 <img src="https://img.shields.io/badge/Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black" alt="tomcat" />
 
 <img src="https://img.shields.io/badge/FRONTEND-1f2937?style=flat-square" alt="frontend" />
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="html" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="css" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="javascript" />
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="react" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="vite" />
+<img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="threejs" />
 
 <img src="https://img.shields.io/badge/DATABASE-1f2937?style=flat-square" alt="database" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="mysql" />
@@ -48,30 +47,31 @@ Full-Stack Developer who builds REST APIs with **Java and Spring Boot**, pairs t
 
 <img src="https://img.shields.io/badge/DEVOPS-1f2937?style=flat-square" alt="devops" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="docker" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="github actions" />
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="aws" />
 <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="linux" />
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="prometheus" />
+<img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="grafana" />
 <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqubeserver&logoColor=white" alt="sonarqube" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="github" />
 
 <img src="https://img.shields.io/badge/TOOLS-1f2937?style=flat-square" alt="tools" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="github" />
+<img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" alt="maven" />
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="postman" />
+<img src="https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white" alt="junit" />
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="vscode" />
 <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white" alt="intellij" />
 
-<img src="https://img.shields.io/badge/DATA-1f2937?style=flat-square" alt="data" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="numpy" />
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="c" />
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="cpp" />
-
 <img src="https://img.shields.io/badge/CONCEPTS-1f2937?style=flat-square" alt="concepts" />
-<img src="https://img.shields.io/badge/Microservices_(Basics)-0db7ed?style=flat-square" alt="microservices" />
-<img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="websockets" />
 <img src="https://img.shields.io/badge/REST_APIs-6DB33F?style=flat-square" alt="rest" />
 <img src="https://img.shields.io/badge/JWT_Auth-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="jwt" />
+<img src="https://img.shields.io/badge/RBAC-1f2937?style=flat-square" alt="rbac" />
+<img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="websockets" />
+<img src="https://img.shields.io/badge/Multi--Tenancy-0db7ed?style=flat-square" alt="multi-tenancy" />
+<img src="https://img.shields.io/badge/Microservices_(Basics)-0db7ed?style=flat-square" alt="microservices" />
 
 </div>
-
 <!--
 ## Featured projects
 
