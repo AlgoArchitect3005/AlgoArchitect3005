@@ -72,15 +72,7 @@ Full-Stack Developer who builds REST APIs with **Java and Spring Boot** and **Ty
 <img src="https://img.shields.io/badge/Microservices_(Basics)-0db7ed?style=flat-square" alt="microservices" />
 
 </div>
-<!--
-## Featured projects
 
-Uncomment this section once you have projects you want to show.
-
-| Project | What it is |
-| --- | --- |
-| [Project name](https://github.com/AlgoArchitect3005/REPO) | One short factual line |
--->
 
 ## 📊 GitHub Stats
  
